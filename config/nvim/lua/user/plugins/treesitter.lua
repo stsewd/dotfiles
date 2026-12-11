@@ -26,6 +26,7 @@ return {
         "bash",
         "sql",
         "vim",
+        "regex",
 
         -- Config files
         "dockerfile",

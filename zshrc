@@ -76,7 +76,7 @@ plugins=(
   git
   fzf
   docker
-  github
+  gh
   rust
   safe-paste
   zsh-completions
